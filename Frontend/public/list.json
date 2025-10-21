@@ -1,0 +1,19 @@
+[
+  { "id": 1, "name": "Story Book", "title": "A classic short story collection for young readers.", "price": 0, "category": "Free", "image": "https://picsum.photos/seed/book1/900/600" },
+  { "id": 2, "name": "Story Book 2", "title": "Another story book description.", "price": 0, "category": "Free", "image": "https://picsum.photos/seed/book2/900/600" },
+  { "id": 3, "name": "Music Book", "title": "An introduction to music theory and practice.", "price": 100, "mrp": 149, "category": "Song", "image": "https://picsum.photos/seed/book3/900/600" },
+  { "id": 4, "name": "Science Book", "title": "A beginner's guide to key scientific concepts.", "price": 50, "mrp": 79, "category": "Paid", "image": "https://picsum.photos/seed/book4/900/600" },
+  { "id": 5, "name": "Art Book", "title": "Creative art and design basics.", "price": 0, "category": "Free", "image": "https://picsum.photos/seed/book5/900/600" },
+  { "id": 6, "name": "History Book", "title": "World history overview.", "price": 0, "category": "Free", "image": "https://picsum.photos/seed/book6/900/600" },
+  { "id": 7, "name": "Cooking Book", "title": "Delicious recipes and kitchen techniques.", "price": 20, "mrp": 39, "category": "Paid", "image": "https://picsum.photos/seed/book7/900/600" },
+  { "id": 8, "name": "Travel Book", "title": "Top travel destinations and tips.", "price": 0, "category": "Free", "image": "https://picsum.photos/seed/book8/900/600" },
+  { "id": 9, "name": "Programming Book", "title": "Learn to code: fundamentals and projects.", "price": 0, "category": "Free", "image": "https://picsum.photos/seed/book9/900/600" },
+  { "id": 10, "name": "Design Book", "title": "UX and UI basics for beginners.", "price": 0, "category": "Free", "image": "https://picsum.photos/seed/book10/900/600" },
+  { "id": 11, "name": "Business Book", "title": "Startup strategies and growth tactics.", "price": 0, "category": "Free", "image": "https://picsum.photos/seed/book11/900/600" },
+  { "id": 12, "name": "Philosophy Book", "title": "Essays and reflections on modern thought.", "price": 0, "category": "Free", "image": "https://picsum.photos/seed/book12/900/600" }
+  ,{ "id": 13, "name": "Advanced JavaScript", "title": "Deep dive into modern JavaScript patterns and async programming.", "price": 29, "mrp": 49, "category": "Paid", "image": "https://picsum.photos/seed/book13/900/600" },
+  { "id": 14, "name": "React Mastery", "title": "Build scalable React apps with hooks, context and performance patterns.", "price": 39, "mrp": 59, "category": "Paid", "image": "https://picsum.photos/seed/book14/900/600" },
+  { "id": 15, "name": "Node.js Backend", "title": "Hands-on guide to building REST APIs and real-time apps with Node.js.", "price": 24, "mrp": 39, "category": "Paid", "image": "https://picsum.photos/seed/book15/900/600" },
+  { "id": 16, "name": "UI/UX Design", "title": "Practical UI/UX techniques to design delightful user experiences.", "price": 19, "mrp": 29, "category": "Paid", "image": "https://picsum.photos/seed/book16/900/600" },
+  { "id": 17, "name": "Data Structures", "title": "Essential algorithms and data structures for interviews and production.", "price": 34, "mrp": 59, "category": "Paid", "image": "https://picsum.photos/seed/book17/900/600" }
+]
